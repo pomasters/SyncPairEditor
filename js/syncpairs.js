@@ -2720,12 +2720,22 @@ import * as SEPTEMBER2026 from '../v/v2.72.0/syncpairs.js';
 import * as OCTOBER2026 from '../v/v2.73.0/syncpairs.js';
 import * as NOVEMBER2026 from '../v/v2.74.0/syncpairs.js';
 import * as DECEMBER2026 from '../v/v2.75.0/syncpairs.js';
+import * as JANUARY2027 from '../v/v2.76.0/syncpairs.js';
 
 
 export const SYNCPAIRS = [
 
 	TEMPLATE1, //Always at the
 	TEMPLATE2, //top of the array
+
+	DISABLE_OPTION("---------------- v2.76.0 (JANUARY2027) ----------------"),
+
+	JANUARY2027.JASMINE_MAREEP,
+	JANUARY2027.CORBEAU_SCOLIPEDE,
+	JANUARY2027.CORBEAU_GARBODOR,
+	JANUARY2027.HOP_DUBWOOL,
+	JANUARY2027.KIERAN_HYDRAPPLE,
+	JANUARY2027.GRUSHA_CETITAN,
 
 	DISABLE_OPTION("---------------- v2.75.0 (DECEMBER2026) ----------------"),
 
